@@ -1,0 +1,6 @@
+numpy
+pyyaml
+pybullet
+PySide6
+pyqtgraph
+pytest      # only for running the tests

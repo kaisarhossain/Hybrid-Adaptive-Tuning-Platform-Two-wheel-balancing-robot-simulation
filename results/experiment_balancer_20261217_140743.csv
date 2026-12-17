@@ -1,0 +1,10 @@
+variant,runs,budget,best,worst,mean,std,reached_target,mean_evals_to_target,verdict_vs_random
+DE,5,150,24.368,34.240,28.646,3.548,5,29,"cannot tell from this data (effect -0.08 std, p=0.94)"
+DE + surrogate,5,150,19.074,27.133,22.625,4.063,5,22,"cannot tell from this data (effect 1.13 std, p=0.13)"
+DE + surrogate + adaptive,5,150,18.394,23.185,20.759,2.175,5,16,"better than reference (effect 1.73 std, p=0.027)"
+ES (mu+lambda),5,150,19.099,23.818,20.889,1.837,5,20,"better than reference (effect 1.73 std, p=0.023)"
+ES (mu+lambda) + surrogate,5,150,15.984,21.087,17.851,1.964,5,17,"better than reference (effect 2.42 std, p=0.007)"
+PSO,5,150,18.155,33.640,24.369,6.635,5,26,"cannot tell from this data (effect 0.63 std, p=0.34)"
+PSO + surrogate,5,150,17.349,26.203,21.055,3.565,5,24,"better than reference (effect 1.51 std, p=0.044)"
+PSO + surrogate + adaptive,5,150,17.451,32.006,21.202,6.123,5,24,"cannot tell from this data (effect 1.19 std, p=0.09)"
+Random Search,5,150,22.261,36.627,28.263,5.747,5,27,reference

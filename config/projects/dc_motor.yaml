@@ -1,0 +1,8 @@
+# Second project: shows the platform is multipurpose (no PyBullet needed, no code changes elsewhere)
+title: DC motor speed control (example)
+plant: dc_motor
+spec: {}
+algorithm: DE
+budget: 200
+population: 10
+seed: 0

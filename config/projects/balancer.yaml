@@ -1,0 +1,9 @@
+# Default project: the two-wheel self-balancing robot (Arduino Uno, MPU6050, dual H-bridge, TT gear motors with encoders)
+title: Two-wheel balancing robot (default)
+plant: balancer
+default: true
+spec: {}            # empty = use the plant's defaults; the app saves your measurements here
+algorithm: PSO
+budget: 300
+population: 12
+seed: 0
